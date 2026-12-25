@@ -1,10 +1,10 @@
 Package: com.tikwok.tv.ezq
-Version: 8.0.2
+Version: 8.0.7
 Section: misc
 Priority: optional
 Architecture: all
-Installed-Size: 124
-Maintainer: EZQ <noreply@example.com>
-Description: TikWok TV - unofficial third-party viewer
+Installed-Size: 960704
+Maintainer: N/A <nobody@example.com>
+Description: This is a webOS application.
 webOS-Package-Format-Version: 2
 webOS-Packager-Version: x.y.x
