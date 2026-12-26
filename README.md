@@ -40,7 +40,7 @@ Open **More** in the app to set the server address (for example `192.168.1.20:80
 ## Package info
 
 - App ID: `com.tikwok.tv.ezq`
-- Version: 8.0.2
+- Version: 8.2.1
 - Resolution: 1920x1080
 
 ## License
