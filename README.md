@@ -26,7 +26,7 @@ Unofficial third-party short-video viewer for LG webOS TVs, made for the remote 
 Search for **TikWok TV** in Homebrew Channel and press Install (once listed).
 
 ### Manual
-1. Download `TikWok_TV_8.0.2.ipk` from the [Releases](../../releases) page.
+1. Download `TikWok_TV_8.2.1.ipk` from the [Releases](../../releases) page.
 2. Install it with the webOS CLI:
    ```
    ares-install --device <your-tv> TikWok_TV_8.0.2.ipk
