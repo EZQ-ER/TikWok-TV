@@ -1,9 +1,9 @@
 Package: com.tikwok.tv.ezq
-Version: 8.0.7
+Version: 8.2.1
 Section: misc
 Priority: optional
 Architecture: all
-Installed-Size: 960704
+Installed-Size: 966751
 Maintainer: N/A <nobody@example.com>
 Description: This is a webOS application.
 webOS-Package-Format-Version: 2
