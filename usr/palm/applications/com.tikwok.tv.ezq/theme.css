@@ -1,0 +1,21 @@
+/* Shorts-style video card with a bright focus ring */
+body:not(.fill) #v,body:not(.fill) #sl{top:16px;height:calc(100% - 32px);width:590px;margin-left:-295px;border-radius:26px}
+body.zv #v,body.zv #sl{outline:0}
+#ring{position:absolute;left:50%;top:8px;bottom:8px;width:606px;margin-left:-303px;border:6px solid #fff;border-radius:34px;box-shadow:0 0 0 2px rgba(0,0,0,.6),0 0 28px rgba(255,255,255,.45);pointer-events:none;opacity:0;transition:opacity .15s;z-index:4}
+body.zv #ring{opacity:1}
+body.fill #ring{left:0;top:0;bottom:0;width:100%;margin:0;border-radius:0}
+
+/* lively purple */
+#barf,.r.btn:not(.foc),#plus:not(.on){background:linear-gradient(90deg,#7b2cff,#c42bff,#ff3db8,#c42bff,#7b2cff)!important;background-size:300% 100%!important;animation:flow 3s linear infinite}
+.r.btn:not(.foc){color:#fff}
+.a.liked .ico svg,#tw b,.r.cur:not(.foc) svg{animation:hue 3s ease-in-out infinite}
+.ld i:nth-child(2),.sd i:nth-child(2){box-shadow:0 0 22px #ff3db8}
+#cb{animation:glow 2.2s ease-in-out infinite}
+@keyframes flow{from{background-position:0 0}to{background-position:150% 0}}
+@keyframes hue{0%,100%{color:#9b4dff}50%{color:#ff3db8}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 8px rgba(123,44,255,.6),0 0 0 16px rgba(196,43,255,.45)}50%{box-shadow:0 0 0 12px rgba(196,43,255,.7),0 0 40px 24px rgba(255,61,184,.45)}}
+
+/* bigger pointer target for seeking */
+#bar{z-index:7;cursor:pointer}#bar:before{content:"";position:absolute;left:0;right:0;top:-18px;bottom:0}
+
+#count{display:none;position:absolute;left:50%;top:36px;transform:translateX(-50%);z-index:6;background:rgba(0,0,0,.6);border-radius:20px;padding:6px 18px;font-size:26px;font-weight:700;pointer-events:none}
